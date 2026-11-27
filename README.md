@@ -14,7 +14,7 @@ Looperman Loop Grabber is designed to streamline your loop discovery process. Fo
 2. **Clone the repository** (or download zip)
 
 ```bash
-  git clone https://github.com/your-username/looperman-loop-grabber-node.git
+  git clone https://github.com/KRYPT-AUDIO/looperman-loop-grabber.git
 ```
 
 3. **Navigate to the project directory:**
@@ -43,7 +43,7 @@ Open notepad (or code editor) and paste in the commands above then save as a ```
 
 ## Authors
 
-- [@808Report](https://github.com/808Report)
+- [@KRYPT-AUDIO](https://github.com/KRYPT-AUDIO)
 
 ## License
 
